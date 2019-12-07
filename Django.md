@@ -7,7 +7,7 @@ Django is a framework for developing web based applications. The framework is th
 ### Evaluation:
 **Initialization**
 * Django was easy to install and get started with. The framework runs with Python and there wasn't much pre-work to ensure compatibility. After pip installing Django, you're free to start working on the tutorial.
-`mark`Score:5/5`/mark`
+<mark> Score:5/5 </mark>
 
 **Documentation**
 
