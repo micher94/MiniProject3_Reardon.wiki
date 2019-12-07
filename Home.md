@@ -11,6 +11,6 @@ These application environments will be evaluated on the following criteria:
 
 ## Environments
 * Android Studio
+* Django (web development)
 * React Native
 * Swift IOS
-* Django (web development)
